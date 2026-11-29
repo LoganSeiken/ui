@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9.9 - 2026-11-29
+
+### Changed
+
+- Changed: `theme.css` now owns the document base layer (full height column body, token background, text color, font and smoothing). Consuming apps must remove their own `html` and `body` rules and font overrides.
+
 ## 0.9.8 - 2026-11-08
 
 ### Fixed
