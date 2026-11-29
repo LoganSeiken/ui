@@ -15,6 +15,8 @@ With Tailwind CSS 4, import the app stylesheet first and the package theme secon
 @import "@loganseiken/ui/theme.css";
 ```
 
+`theme.css` also owns the document base layer (page height, background, text color, font and smoothing), so an application stylesheet needs only these two imports.
+
 For apps without Tailwind or using another technology, import only the plain CSS tokens:
 
 ```css

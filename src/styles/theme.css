@@ -40,5 +40,26 @@
   --tracking-caps: var(--ui-tracking-caps);
 }
 
+/*
+ * Base layer: the one place that styles the document, so every app of the suite looks the same
+ * outside and inside the shell. Apps import this file and add no html or body rules of their own.
+ */
+@layer base {
+  html {
+    height: 100%;
+  }
+
+  body {
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+    background: var(--ui-background);
+    color: var(--ui-foreground);
+    font-family: var(--ui-font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
 /* Tailwind scans the consuming package's installed dist directory. */
 @source "./";
